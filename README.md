@@ -50,6 +50,10 @@ The purpose of this lab is to demonstrate cloud architecture, networking, comput
 - AWS IAM
 - AWS CloudTrail
 
+## Author
+Charles Thomas  
+GitHub: [SONARGUY726](https://github.com/SONARGUY726)
+
 ---
 
 ## Repository Structure
@@ -75,3 +79,7 @@ aws-3tier-web-application-ec2-rds-alb/
     ├── deployment-steps.md
     ├── troubleshooting.md
     └── lessons-learned.md
+
+## Author
+Charles Thomas  
+GitHub: [SONARGUY726](https://github.com/SONARGUY726)
