@@ -79,7 +79,3 @@ aws-3tier-web-application-ec2-rds-alb/
     ├── deployment-steps.md
     ├── troubleshooting.md
     └── lessons-learned.md
-
-## Author
-Charles Thomas  
-GitHub: [SONARGUY726](https://github.com/SONARGUY726)
